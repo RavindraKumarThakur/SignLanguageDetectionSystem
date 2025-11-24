@@ -1,0 +1,88 @@
+# =====================================
+# OS / System
+# =====================================
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
+signenv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =====================================
+# IDE files
+# =====================================
+.vscode/
+.idea/
+
+# =====================================
+# Jupyter / Colab
+# =====================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# =====================================
+# Model & Encoder Files
+# =====================================
+# DO NOT COMMIT trained model to GitHub
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.onnx
+model/
+checkpoint/
+saved_model/
+
+# =====================================
+# Dataset files
+# =====================================
+dataset/
+data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.csv
+*.npz
+*.npy
+
+# =====================================
+# Temporary files
+# =====================================
+logs/
+tmp/
+temp/
+__temp__/
+
+# =====================================
+# Google Colab / Drive
+# =====================================
+drive/
+MyDrive/
+gdrive
+
+# =====================================
+# OS Crash Logs
+# =====================================
+*.log
+
+# =====================================
+# Training artifacts
+# =====================================
+*.ckpt
+*.weights
+*.json
+wandb/
